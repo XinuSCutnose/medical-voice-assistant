@@ -1,0 +1,5 @@
+PATIENT CLINICAL SUMMARY & DISCHARGE NOTES
+- Preliminary Assessment: Acute pericarditis (inflammation of the heart lining), exacerbated by lying flat and deep inspiration. Ruled out acute myocardial infarction via normal ECG and troponin levels.
+- Prescribed Medication: Ibuprofen 600 mg every 8 hours with food for 7 days; Colchicine 0.5 mg twice daily for 3 months.
+- Activity & Lifestyle Instructions: Avoid strenuous exercise (including running) for 2 weeks. Sleep propped up with an extra pillow to reduce chest discomfort.
+- Follow-Up: Return to the cardiology clinic in 7 days for a repeat echocardiogram.

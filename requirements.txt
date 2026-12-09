@@ -1,0 +1,7 @@
+﻿google-genai
+chromadb
+numpy
+scipy
+sounddevice
+pygame
+edge-tts

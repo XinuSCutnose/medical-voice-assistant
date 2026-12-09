@@ -1,0 +1,9 @@
+﻿api_key.txt
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+reply.mp3
+query.wav
+data/live_consultation.wav
+data/transcript_*.txt
